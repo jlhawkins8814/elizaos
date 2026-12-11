@@ -3,7 +3,7 @@
   "repo": "",
   "iconUrl": "",
   "release": true,
-  "tv": false,
+  "tv": true,
   "theme": {},
   "features": {},
   "name": "My App",
